@@ -62,8 +62,9 @@ Route::group(['middleware' => ['version.update']], function () {
     });
 });
 
-Route::get('version-update', [VersionUpdateController::class, 'versionUpdate'])->name('version-update');
-Route::post('process-update', [VersionUpdateController::class, 'processUpdate'])->name('process-update');
+// Version update page disabled: send anyone who lands here to the homepage.
+Route::get('version-update', function () { return redirect('/'); })->name('version-update');
+// Route::post('process-update', [VersionUpdateController::class, 'processUpdate'])->name('process-update');
 
 Route::get('/linkstorage', function () {
     Artisan::call('storage:link');

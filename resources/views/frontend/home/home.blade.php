@@ -125,7 +125,7 @@
     <div class="hero-overlay"></div>
     <div class="container">
         <div class="row">
-            <div class="col-lg-7" style="margin-top:10%">
+            <div class="col-lg-7" style="margin-top:20%">
                 <h1 class="display-3 font-weight-bold mb-3 text-white mt-5" style="line-height: 1;font-weight:600">Advanced IVF & Embryology Training Programmes</h1>
                 <p class="lead mb-3 text-white" >Learn from India’s leading fertility experts with hands-on training inside fully-equipped embryology and ICSI laboratories.</p>
                 <div class="d-flex flex-wrap gap-3">
@@ -140,7 +140,7 @@
 <section class="py-5" style="background: #fffafa;">
     <div class="container py-5">
         <h2 class="text-center font-weight-bold mb-5" style="font-size: 2.5rem;">Programmes We Offer</h2>
-        <div class="row mobile-scroll-x">
+        <div class="row">
             <div class="col-md-4">
                 <div class="prog-card shadow-soft mb-4">
                     <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=500" class="w-100">
@@ -230,6 +230,8 @@
         </div>
     </div>
 </section>
+
+
 
 <section id="apply-training" class="py-5 bg-white">
     <div class="container py-5">

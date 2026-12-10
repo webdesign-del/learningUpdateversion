@@ -12,6 +12,9 @@ class VersionUpdate
 
     public function handle(Request $request, Closure $next)
     {
+        // Version update check disabled: always continue to the app.
+        return $next($request);
+
         $codeBuildVersion = config('app.build_version');
         $dbBuildVersion = getCustomerCurrentBuildVersion();
 
